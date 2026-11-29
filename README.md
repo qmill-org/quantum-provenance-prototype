@@ -85,7 +85,8 @@ Captures are taken with `python -m qmill_quantum_provenance.live.capture
 <provider> <job ids> --out captures` and need provider credentials in the
 environment (see `scripts/` for the submission side and `runs/` for what was
 submitted). Captures are sanitized before they are written: secrets,
-AWS account and IBM IAM identifiers, and credentials in free text are masked,
+AWS account, IBM IAM and IonQ project and submitter identifiers, and
+credentials in free text are masked,
 and program text is replaced by its SHA-256 digest and size.
 
 The captures contain responses about the authors' own purpose-run jobs. The

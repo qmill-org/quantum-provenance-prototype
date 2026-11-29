@@ -19,6 +19,10 @@ _BUCKET_ACCOUNT = re.compile(r"(amazon-braket-[a-z0-9-]+?-)(\d{12})\b")
 # IBM Cloud IAM principals (e.g. the session resource's ``user_id``).
 _IBM_IAM_ID = re.compile(r"\b(iam-ServiceId-|iam-Profile-|IBMid-)[A-Za-z0-9-]+")
 IBM_IAM_PLACEHOLDER = "<masked>"
+# Account-scoped identifiers returned as plain UUIDs (IonQ project and submitting
+# user), which no value pattern can recognise.
+ACCOUNT_KEYS = frozenset({"project_id", "submitter_id"})
+ACCOUNT_KEY_PLACEHOLDER = "<masked>"
 
 
 # Fields holding program text. Submitted and compiled programs can embed
@@ -73,6 +77,8 @@ def sanitize(value: Any) -> Any:
                 mask_identifiers(str(k)): (
                     digest_program(v)
                     if k in PROGRAM_FIELDS and isinstance(v, str) and v
+                    else ACCOUNT_KEY_PLACEHOLDER
+                    if k in ACCOUNT_KEYS and isinstance(v, str) and v
                     else _mask(v)
                 )
                 for k, v in item.items()

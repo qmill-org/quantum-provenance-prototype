@@ -10,8 +10,8 @@ every capture taken after its tag is held-out data for it.
 
 - Live retrieval layers for Amazon Braket, IBM Quantum, IonQ (API v0.4) and
   Quandela (`live/`), with capture, sanitization (secrets, account identifiers,
-  IBM IAM principals, credentials in free text, program text replaced by
-  digests) and validation tools.
+  IBM IAM principals, IonQ project and submitter identifiers, credentials in
+  free text, program text replaced by digests) and validation tools.
 - 30 sanitized captures of real jobs (`captures/`), run on purpose from the
   run ledgers (`runs/`): IonQ Forte-1, Rigetti Cepheus, IQM Garnet, AQT Ibex-Q1
   and QuEra Aquila (analog) through Braket; IBM `ibm_aachen` (Sampler,

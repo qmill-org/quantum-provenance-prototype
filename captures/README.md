@@ -14,7 +14,8 @@ adapters were designed, so they test the design rather than confirm it.
    `native.json` (the provider responses) and `manifest.json` (per-operation
    outcome and mapping notes).
 2. Captures are sanitized before writing: secret-like keys redacted, AWS
-   account identifiers replaced by `000000000000`, and submitted or compiled
+   account identifiers replaced by `000000000000`, IBM IAM principals and the
+   IonQ `project_id` and `submitter_id` replaced by `<masked>`, and submitted or compiled
    program text replaced by a SHA-256 digest and byte size.
 3. `python -m qmill_quantum_provenance.live.validate captures` runs the
    unchanged `v0.1.0` adapters over every capture, validates each record

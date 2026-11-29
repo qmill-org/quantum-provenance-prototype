@@ -119,11 +119,18 @@ def test_sanitize_masks_account_ids_secrets_and_program_text() -> None:
             "action": {"source": "OPENQASM 3.0; secret_algorithm;"},
             "ionqMetadata": {"compiledProgram": ""},
             "session": {"user_id": "iam-ServiceId-00000000-1111-2222-3333"},
+            "job": {
+                "project_id": "d0000000-0000-4000-8000-000000000001",
+                "submitter_id": "d0000000-0000-4000-8000-000000000002",
+                "parent_job_id": None,
+            },
         }
     )
     text = json.dumps(cleaned)
     assert ACCOUNT not in text
     assert cleaned["session"]["user_id"] == "iam-ServiceId-<masked>"
+    assert cleaned["job"]["project_id"] == cleaned["job"]["submitter_id"] == "<masked>"
+    assert cleaned["job"]["parent_job_id"] is None
     assert '"s"' not in text
     assert "secret_algorithm" not in text
     assert cleaned["action"]["source"].startswith("<program redacted sha256=")
