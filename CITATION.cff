@@ -38,10 +38,13 @@ preferred-citation:
     - family-names: Stirbu
       given-names: Vlad
       affiliation: "University of Jyväskylä"
+      orcid: "https://orcid.org/0000-0001-9462-5922"
     - family-names: Mikkonen
       given-names: Tommi
       affiliation: "University of Jyväskylä"
+      orcid: "https://orcid.org/0000-0002-8540-9918"
     - family-names: Pautasso
       given-names: Cesare
       affiliation: "Università della Svizzera Italiana"
+      orcid: "https://orcid.org/0000-0002-2748-9665"
   year: 2026
