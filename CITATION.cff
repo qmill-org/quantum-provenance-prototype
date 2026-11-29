@@ -12,6 +12,8 @@ type: software
 authors:
   - family-names: Peltonen
     given-names: Jouni
+    affiliation: "University of Jyväskylä; QMill Oy"
+    orcid: "https://orcid.org/0009-0000-9673-9827"
 version: 0.1.0
 date-released: "2026-07-20"
 license: MIT
@@ -31,10 +33,15 @@ preferred-citation:
   authors:
     - family-names: Peltonen
       given-names: Jouni
+      affiliation: "University of Jyväskylä; QMill Oy"
+      orcid: "https://orcid.org/0009-0000-9673-9827"
     - family-names: Stirbu
       given-names: Vlad
+      affiliation: "University of Jyväskylä"
     - family-names: Mikkonen
       given-names: Tommi
+      affiliation: "University of Jyväskylä"
     - family-names: Pautasso
       given-names: Cesare
+      affiliation: "Università della Svizzera Italiana"
   year: 2026

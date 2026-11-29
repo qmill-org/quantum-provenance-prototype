@@ -6,7 +6,9 @@
     "license": "MIT",
     "creators": [
         {
-            "name": "Peltonen, Jouni"
+            "name": "Peltonen, Jouni",
+            "affiliation": "University of Jyväskylä; QMill Oy",
+            "orcid": "0009-0000-9673-9827"
         }
     ],
     "keywords": [
