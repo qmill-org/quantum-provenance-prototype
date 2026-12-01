@@ -4,7 +4,7 @@
   "arms": {
     "B": "flat baseline (comparison/baseline.py)",
     "V1": "v0.1.0",
-    "V2": "c0d5db5",
+    "V2": "d14cca7",
     "V2f": "baseline-freeze (adapters as frozen for the hold-out set)"
   },
   "summary": {
@@ -413,50 +413,50 @@
     "holdout": {
       "B": {
         "total": {
-          "correct": 62,
-          "misleading": 5,
-          "undeterminable": 23,
+          "correct": 69,
+          "misleading": 6,
+          "undeterminable": 24,
           "no_record": 0
         },
         "per_question": {
           "Q0": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q1": {
-            "correct": 4,
+            "correct": 5,
             "misleading": 0,
             "undeterminable": 4,
             "no_record": 0
           },
           "Q2": {
-            "correct": 4,
+            "correct": 5,
             "misleading": 2,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q3": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q4": {
-            "correct": 6,
+            "correct": 7,
             "misleading": 3,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q6": {
             "correct": 5,
-            "misleading": 0,
+            "misleading": 1,
             "undeterminable": 2,
             "no_record": 0
           },
           "Q7": {
-            "correct": 4,
+            "correct": 5,
             "misleading": 0,
             "undeterminable": 4,
             "no_record": 0
@@ -474,13 +474,13 @@
             "no_record": 0
           },
           "Q11": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "N1": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -488,7 +488,7 @@
           "N2": {
             "correct": 9,
             "misleading": 0,
-            "undeterminable": 0,
+            "undeterminable": 1,
             "no_record": 0
           },
           "N3": {
@@ -504,50 +504,50 @@
           "correct": 68,
           "misleading": 3,
           "undeterminable": 19,
-          "no_record": 0
+          "no_record": 9
         },
         "per_question": {
           "Q0": {
             "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "Q1": {
             "correct": 7,
             "misleading": 1,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "Q2": {
             "correct": 4,
             "misleading": 2,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "Q3": {
             "correct": 3,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "Q4": {
             "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "Q6": {
             "correct": 5,
             "misleading": 0,
             "undeterminable": 2,
-            "no_record": 0
+            "no_record": 1
           },
           "Q7": {
             "correct": 4,
             "misleading": 0,
             "undeterminable": 4,
-            "no_record": 0
+            "no_record": 1
           },
           "Q8": {
             "correct": 0,
@@ -565,19 +565,19 @@
             "correct": 3,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "N1": {
             "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "N2": {
             "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
-            "no_record": 0
+            "no_record": 1
           },
           "N3": {
             "correct": 9,
@@ -589,38 +589,38 @@
       },
       "V2": {
         "total": {
-          "correct": 87,
+          "correct": 95,
           "misleading": 0,
-          "undeterminable": 3,
+          "undeterminable": 4,
           "no_record": 0
         },
         "per_question": {
           "Q0": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q1": {
-            "correct": 8,
+            "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q2": {
-            "correct": 6,
+            "correct": 7,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q3": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q4": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -628,11 +628,11 @@
           "Q6": {
             "correct": 5,
             "misleading": 0,
-            "undeterminable": 2,
+            "undeterminable": 3,
             "no_record": 0
           },
           "Q7": {
-            "correct": 8,
+            "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -650,19 +650,19 @@
             "no_record": 0
           },
           "Q11": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "N1": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "N2": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -677,38 +677,38 @@
       },
       "V2f": {
         "total": {
-          "correct": 87,
+          "correct": 95,
           "misleading": 0,
-          "undeterminable": 3,
+          "undeterminable": 4,
           "no_record": 0
         },
         "per_question": {
           "Q0": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q1": {
-            "correct": 8,
+            "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q2": {
-            "correct": 6,
+            "correct": 7,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q3": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "Q4": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -716,11 +716,11 @@
           "Q6": {
             "correct": 5,
             "misleading": 0,
-            "undeterminable": 2,
+            "undeterminable": 3,
             "no_record": 0
           },
           "Q7": {
-            "correct": 8,
+            "correct": 9,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -738,19 +738,19 @@
             "no_record": 0
           },
           "Q11": {
-            "correct": 3,
+            "correct": 4,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "N1": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
           },
           "N2": {
-            "correct": 9,
+            "correct": 10,
             "misleading": 0,
             "undeterminable": 0,
             "no_record": 0
@@ -5631,6 +5631,151 @@
             "Q11": "correct",
             "Q2": "correct",
             "Q7": "correct",
+            "Q6": "undeterminable",
+            "N1": "correct",
+            "N2": "correct"
+          }
+        }
+      },
+      "sensitivity": {
+        "B_Q4_cautious": "undeterminable"
+      }
+    },
+    {
+      "capture": "quandela/e7fd2893-c09c-4c02-b781-a27ae6e646c0",
+      "set": "holdout",
+      "truth": {
+        "Q0": true,
+        "Q4": "quandela",
+        "Q1": "observed_counts",
+        "Q11": {
+          "|1,1>": 1000
+        },
+        "Q2": "provider",
+        "Q7": 100000,
+        "Q3": "unknown_time",
+        "Q6": 1000,
+        "N1": "qpu:belenos",
+        "N2": [
+          "2026-11-19T12:19:24.978729+00:00",
+          "2026-11-27T18:30:12.746389+00:00"
+        ]
+      },
+      "arms": {
+        "B": {
+          "answers": {
+            "Q0": true,
+            "Q4": "quandela",
+            "Q1": "observed_counts",
+            "Q11": {
+              "|1,1>": 1000
+            },
+            "Q2": "provider",
+            "Q7": 100000,
+            "Q3": "unknown_time",
+            "Q6": 100000,
+            "N1": "qpu:belenos",
+            "N2": [
+              "2026-11-19T12:19:24.978729+00:00",
+              null
+            ]
+          },
+          "scores": {
+            "Q0": "correct",
+            "Q4": "correct",
+            "Q1": "correct",
+            "Q11": "correct",
+            "Q2": "correct",
+            "Q7": "correct",
+            "Q3": "correct",
+            "Q6": "misleading",
+            "N1": "correct",
+            "N2": "undeterminable"
+          }
+        },
+        "V1": {
+          "answers": {
+            "Q0": "no_record",
+            "Q4": "no_record",
+            "Q1": "no_record",
+            "Q11": "no_record",
+            "Q2": "no_record",
+            "Q7": "no_record",
+            "Q3": "no_record",
+            "Q6": "no_record",
+            "N1": "no_record",
+            "N2": "no_record"
+          },
+          "scores": {
+            "Q0": "no_record",
+            "Q4": "no_record",
+            "Q1": "no_record",
+            "Q11": "no_record",
+            "Q2": "no_record",
+            "Q7": "no_record",
+            "Q3": "no_record",
+            "Q6": "no_record",
+            "N1": "no_record",
+            "N2": "no_record"
+          }
+        },
+        "V2": {
+          "answers": {
+            "Q0": true,
+            "Q4": "quandela",
+            "Q1": "observed_counts",
+            "Q11": {
+              "|1,1>": 1000
+            },
+            "Q2": "provider",
+            "Q7": 100000,
+            "Q3": "unknown_time",
+            "Q6": "undeterminable",
+            "N1": "qpu:belenos",
+            "N2": [
+              "2026-11-19T12:19:24.978729+00:00",
+              "2026-11-27T18:30:12.746389+00:00"
+            ]
+          },
+          "scores": {
+            "Q0": "correct",
+            "Q4": "correct",
+            "Q1": "correct",
+            "Q11": "correct",
+            "Q2": "correct",
+            "Q7": "correct",
+            "Q3": "correct",
+            "Q6": "undeterminable",
+            "N1": "correct",
+            "N2": "correct"
+          }
+        },
+        "V2f": {
+          "answers": {
+            "Q0": true,
+            "Q4": "quandela",
+            "Q1": "observed_counts",
+            "Q11": {
+              "|1,1>": 1000
+            },
+            "Q2": "provider",
+            "Q7": 100000,
+            "Q3": "unknown_time",
+            "Q6": "undeterminable",
+            "N1": "qpu:belenos",
+            "N2": [
+              "2026-11-19T12:19:24.978729+00:00",
+              "2026-11-27T18:30:12.746389+00:00"
+            ]
+          },
+          "scores": {
+            "Q0": "correct",
+            "Q4": "correct",
+            "Q1": "correct",
+            "Q11": "correct",
+            "Q2": "correct",
+            "Q7": "correct",
+            "Q3": "correct",
             "Q6": "undeterminable",
             "N1": "correct",
             "N2": "correct"

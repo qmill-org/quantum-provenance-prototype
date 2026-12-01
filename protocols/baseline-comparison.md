@@ -279,6 +279,24 @@ which also shows that the evidence state alone does not tell a machine reader
 whether derived values are relabelled observations or computed estimates
 (input to R2.4).
 
+### 2026-12-01: Quandela Belenos QPU (pending at the freeze)
+
+Job `e7fd2893` (HOM, two photons in two modes, 1000 samples requested),
+submitted 2026-11-19 and pending at the freeze, ran on 2026-11-27 and was
+captured on 2026-12-01 by its id alone. Scored as pre-registered, before any
+change:
+
+| Arm | frozen questions c/m/u/n | Q11 |
+|---|---|---|
+| B | 7 / 1 / 1 / 0 (misleading: Q6, 100000 detection events read as requested shots) | 1 / 0 / 0 / 0 |
+| V1 | 0 / 0 / 0 / 9 (no Quandela adapter) | 0 / 0 / 0 / 1 |
+| V2 | 8 / 0 / 1 / 0 (undeterminable: Q6, requested samples not returned) | 1 / 0 / 0 / 0 |
+| V2f (frozen) | 8 / 0 / 1 / 0 | 1 / 0 / 0 / 0 |
+
+No failure was found and nothing was changed. Cumulative hold-out set (ten
+jobs), frozen questions: B 69/6/24/0, V1 68/3/19/9, V2 95/0/4/0,
+V2f 95/0/4/0. The development set is unchanged.
+
 ## Log
 
 | Date | Change | Reason |
@@ -296,3 +314,4 @@ whether derived values are relabelled observations or computed estimates
 | 2026-11-20 | F16 fixed: the IonQ retrieval layer follows `results.probabilities.url`; a multi-circuit parent records results as not applicable, pointing to its child jobs (shared rule: an adapter's own not-applicable explanation is not overwritten or warned about). Parent re-captured; child jobs `06b000ed-feec…`, `06b000ed-feed…` captured. | Post-freeze fix of a hold-out failure; before (`b91d015`) and after reported. |
 | 2026-11-20 | H1 IBM and AQT hold-out results recorded; F17 recorded (scored, V2 misleading on Q6). | Results reported before any fix. |
 | 2026-11-20 | F17 fixed: requested shots not read from a twirled Sampler's post-processor; IBM adapter states them as not exposed. Job `dc00tp56` re-captured. | Post-freeze fix of a hold-out failure; before (`0eb4c30`) and after reported. |
+| 2026-12-01 | Belenos QPU hold-out job captured and scored; no failure, no change. | Last job pending at the freeze. |

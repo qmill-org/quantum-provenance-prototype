@@ -229,3 +229,13 @@ captured after the `baseline-freeze` tag.
   *Fixed after being reported:* the retrieval layer no longer takes the
   per-randomization shots for the request; the record states requested shots
   as not exposed by the provider (the application can supply them).
+
+## Quandela Belenos QPU (captured 2026-12-01, hold-out)
+
+`qpu:belenos/e7fd2893-c09c-4c02-b781-a27ae6e646c0`: two-photon HOM
+experiment, 1000 samples requested, submitted 2026-11-19 on the free plan.
+It waited in the queue until 2026-11-27 and ran for 19 s (`duration`, whole
+seconds). The provider reports `shots` = 100000 (photon-detection events)
+and returns 1000 samples (`|1,1>`); the requested number of samples is not
+returned. The record from the adapter as frozen at `baseline-freeze` is
+schema-valid with no finding; no change was needed.

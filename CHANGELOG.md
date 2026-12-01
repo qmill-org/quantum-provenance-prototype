@@ -12,11 +12,12 @@ every capture taken after its tag is held-out data for it.
   Quandela (`live/`), with capture, sanitization (secrets, account identifiers,
   IBM IAM principals, IonQ project and submitter identifiers, credentials in
   free text, program text replaced by digests) and validation tools.
-- 30 sanitized captures of real jobs (`captures/`), run on purpose from the
+- 31 sanitized captures of real jobs (`captures/`), run on purpose from the
   run ledgers (`runs/`): IonQ Forte-1, Rigetti Cepheus, IQM Garnet, AQT Ibex-Q1
   and QuEra Aquila (analog) through Braket; IBM `ibm_aachen` (Sampler,
   Estimator, Batch, twirling, cancellation); IonQ simulators (noise models,
-  multi-circuit with child jobs, a failed job); Quandela `sim:belenos`; three
+  multi-circuit with child jobs, a failed job); Quandela `sim:belenos` and the
+  `qpu:belenos` photonic QPU; three
   expired Braket tasks. Findings F1–F18 in `captures/README.md`.
 - Quandela as a new provider, integrated under a pre-registered protocol
   (`protocols/new-provider-quandela.md`).
