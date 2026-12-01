@@ -83,7 +83,7 @@ EVALUATION_CAPTURES: dict[str, str] = {
     "braket": "braket/c5f722a5-ee93-443e-8d89-f7ab285d7f69",  # IonQ Forte-1 via Braket
     "ibm": "ibm/dbvb21eppgvc73e5o380",  # Sampler, ibm_aachen
     "ionq": "ionq/01a1f2eb-d155-7632-bc4e-f340de096f01",  # forte-1 noise-model simulator
-    "quandela": "quandela/5614c93a-8d77-43f0-81c6-7a13a935255e",  # sim:belenos HOM
+    "quandela": "quandela/e7fd2893-c09c-4c02-b781-a27ae6e646c0",  # qpu:belenos HOM (photonic QPU)
 }
 
 

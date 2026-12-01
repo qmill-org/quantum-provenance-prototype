@@ -66,7 +66,8 @@ every capture taken after its tag is held-out data for it.
   the `v0.1.0` report is kept frozen).
 - The evaluation report (`artifact/evaluation-results.json`) and example
   records are computed from real captures, one per provider path, with the
-  application context recorded at submission. The `v0.1.0` schema-change,
+  application context recorded at submission (Quandela: the `qpu:belenos`
+  hardware job, which carries device characterization). The `v0.1.0` schema-change,
   field-rename and no-calibration experiments are removed (superseded).
 
 ### Service

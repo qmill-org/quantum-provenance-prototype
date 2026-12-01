@@ -183,16 +183,16 @@
       "attribute_evidence_counts": {
         "application_captured": 5,
         "derived": 3,
-        "not_applicable": 5,
-        "provider_supplied": 11,
+        "not_applicable": 4,
+        "provider_supplied": 12,
         "unavailable": 1
       },
       "evidence_total": 25,
-      "fixture_id": "sim:belenos/5614c93a-8d77-43f0-81c6-7a13a935255e",
+      "fixture_id": "qpu:belenos/e7fd2893-c09c-4c02-b781-a27ae6e646c0",
       "inventory_classification": {
         "by_attribute": {
           "artifact.compiled": "provider_supplied",
-          "characterization": "not_applicable",
+          "characterization": "provider_supplied",
           "compilation.compiler": "unavailable",
           "compilation.logical_to_physical_mapping": "unavailable",
           "device.hardware_provider": "provider_supplied",
@@ -219,8 +219,8 @@
         "counts": {
           "application_captured": 3,
           "derived": 3,
-          "not_applicable": 5,
-          "provider_supplied": 9,
+          "not_applicable": 4,
+          "provider_supplied": 10,
           "unavailable": 4
         },
         "unclassified": 0
@@ -230,7 +230,7 @@
         "provider_reported": 0,
         "qmill_facing": 1
       },
-      "record_id": "qprov:quandela:5d27907cad1c18e3502f2f2b950c711d",
+      "record_id": "qprov:quandela:8f1850331ce0b1a5cd5053f5fb5f3645",
       "results_available": true
     }
   },
